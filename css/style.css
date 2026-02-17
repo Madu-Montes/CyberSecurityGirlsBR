@@ -1,10 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&family=Raleway:wght@600;700&display=swap');
 
+:root{
+  --primary: #070916;
+  --secondary: #fc4a0c;
+  --tertiary: #421591;
+  --mean-color: #ff5c26;
+  --neutral-color: #EBEBEB;
+}
+
 /* ===== BASE ===== */
 body {
   font-family: 'Poppins', sans-serif;
-  background-color: #ffffff;
-  color: #333;
+  background-color: #fff;
+  color: var(--primary);
 }
 
 /* ===== NAVBAR ===== */
@@ -24,7 +32,7 @@ body {
 .navbar-nav .nav-link {
   position: relative;
   font-weight: 500;
-  color: #333;
+  color: var(--primary);
   transition: color 0.3s ease;
   padding: 0.5rem 0.75rem;
 }
@@ -36,12 +44,12 @@ body {
   height: 2px;
   left: 0;
   bottom: 0;
-  background-color: #df4f15;
+  background-color: var(--mean-color);
   transition: width 0.3s ease;
 }
 
 .navbar-nav .nav-link:hover {
-  color: #df4f15;
+  color: var(--mean-color);
 }
 
 .navbar-nav .nav-link:hover::after {
@@ -50,7 +58,7 @@ body {
 
 /* ===== BOTÕES ===== */
 .btn-voluntaria {
-  background: linear-gradient(90deg, #df4f15, #f78e4f);
+  background: linear-gradient(90deg, var(--mean-color), #f78e4f);
   color: white;
   border: none;
   padding: 0.5rem 1rem;
@@ -63,13 +71,13 @@ body {
 }
 
 .btn-outline-dark:hover {
-  background-color: #df4f15;
+  background-color: var(--mean-color);
   color: #fff;
-  border-color: #df4f15;
+  border-color: var(--mean-color);
 }
 
 .btn-parceiro {
-  background-color: #6C3FC9;
+  background-color: var(--tertiary);
   color: #fff;
   font-weight: 600;
   border-radius: 25px;
@@ -82,7 +90,7 @@ body {
 }
 
 .btn-vermais {
-  background-color: #6C3FC9;         
+  background-color: var(--tertiary);         
   color: #fff;
   border: none;
   padding: 0.6rem 1.5rem;
@@ -109,7 +117,7 @@ body {
 }
 
 .hero h1 {
-  color: #1c1c1c;
+  color: var(--primary);
   font-size: 3rem;
   line-height: 1.3;
   font-weight: 800;
@@ -136,18 +144,18 @@ body {
 
 /* ===== SOBRE A CSG ===== */
 .sobre-csg {
-  background-color: #f9f9f9;
+  background-color: var(--neutral-color);
 }
 
 .sobre-csg h2 {
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
-  color: #1c1c1c;
+  color: var(--primary);
   font-size: 2rem;
 }
 
 .sobre-csg .text-orange {
-  color: #df4f15;
+  color: var(--mean-color);
 }
 
 .sobre-csg p {
@@ -171,26 +179,17 @@ body {
   font-size: 1.2rem;
 }
 
-.btn-social.instagram {
-  background-color: #f85437; 
+.btn-social.instagram, .btn-social.linkedin {
+  background-color: var(--secondary); 
 }
 
-.btn-social.instagram:hover {
-  background-color: #df4f15;
+.btn-social.instagram:hover, .btn-social.linkedin:hover {
+  background-color: var(--mean-color);
 }
-
-.btn-social.linkedin {
-  background-color: #f2784b; 
-}
-
-.btn-social.linkedin:hover {
-  background-color: #df4f15;
-}
-
 
 /* ===== BIG NUMBERS ===== */
 .big-numbers-section {
-  background-color: #f9f9f9;
+  background-color: var(--neutral-color);
 }
 
 .big-numbers-wrapper {
@@ -233,7 +232,7 @@ body {
 /* ===== TÍTULOS GERAIS ===== */
 .section-title {
   font-size: 2rem;
-  color: #df4f15;
+  color: var(--mean-color);
   font-weight: 700;
   font-family: 'Raleway', sans-serif;
 }
@@ -277,7 +276,7 @@ body {
 
 /* ===== RODAPÉ ===== */
 .footer-custom {
-  background-color: #df4f15;
+  background-color: var(--mean-color);
   color: #fff;
   font-size: 0.95rem;
   text-align: center;
@@ -299,8 +298,8 @@ body {
     position: fixed;
     bottom: 20px;
     right: 20px;
-    background-color: #df4f15;
-    color: white;
+    background-color: var(--mean-color);
+    color: #fff;
     border: none;
     border-radius: 50%;
     width: 50px;
@@ -314,6 +313,6 @@ body {
     display: none; 
 }
 #btnTopo:hover {
-    background-color: #333;
+    background-color: var(--primary);
 }
 
